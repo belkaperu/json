@@ -1,0 +1,145 @@
+name: Publicar APK (sincronizar version_android)
+
+# Cuando se sube un app.apk nuevo, las apps ya instaladas tienen que enterarse.
+# La app compara su versionCode con config_app.json → version_android: si es menor,
+# muestra un aviso cancelable y a las 24 h pasa a OBLIGATORIO (no deja continuar).
+# Este workflow mantiene ese número igual al versionCode real del app.apk subido,
+# así nadie tiene que acordarse de editarlo a mano.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'app.apk'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-apk
+  cancel-in-progress: false
+
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v5
+
+      - name: Preparar Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+
+      - name: Leer paquete y versionCode del APK
+        id: apk
+        run: |
+          set -uo pipefail
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"
+          AAPT2=""
+          if [ -n "$SDK" ] && [ -d "$SDK/build-tools" ]; then
+            AAPT2="$(find "$SDK/build-tools" -mindepth 2 -maxdepth 2 -name aapt2 -type f | sort -V | tail -1)"
+          fi
+          if [ -z "$AAPT2" ]; then
+            AAPT2="$(command -v aapt2 || true)"
+          fi
+          if [ -z "$AAPT2" ]; then
+            echo "::warning::No hay aapt2 en el runner: actualiza version_android a mano."
+            echo "encontrado=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          BADGING="$("$AAPT2" dump badging app.apk)"
+          PAQUETE="$(printf '%s\n' "$BADGING" | sed -n "s/^package: name='\([^']*\)'.*/\1/p")"
+          VCODE="$(printf '%s\n' "$BADGING" | sed -n "s/^package:.*versionCode='\([0-9]*\)'.*/\1/p")"
+
+          if [ -z "$VCODE" ]; then
+            echo "::warning::No se pudo leer el versionCode de app.apk."
+            echo "encontrado=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          echo "APK detectado: paquete=$PAQUETE versionCode=$VCODE"
+          {
+            echo "encontrado=true"
+            echo "paquete=$PAQUETE"
+            echo "version_code=$VCODE"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Avisar si el APK no es de la app publicada
+        if: steps.apk.outputs.encontrado == 'true' && steps.apk.outputs.paquete != 'dza.fut.paipo'
+        run: |
+          echo "::warning::El app.apk subido es del paquete '${{ steps.apk.outputs.paquete }}', no de dza.fut.paipo. Revisa que sea el APK correcto."
+
+      - name: Actualizar config_app.json
+        if: steps.apk.outputs.encontrado == 'true'
+        env:
+          VERSION_CODE: ${{ steps.apk.outputs.version_code }}
+        run: |
+          node <<'JS'
+          const fs = require('fs');
+
+          const ruta = 'config_app.json';
+          const config = JSON.parse(fs.readFileSync(ruta, 'utf8'));
+          const nuevo = Number(process.env.VERSION_CODE);
+          const actual = Number(config.version_android) || 0;
+
+          if (nuevo === actual) {
+            console.log(`Sin cambios: version_android ya es ${actual}.`);
+            process.exit(0);
+          }
+
+          if (nuevo < actual) {
+            console.log(
+              `::warning::El APK subido (versionCode ${nuevo}) es mas viejo que el minimo configurado (${actual}). ` +
+              'No se baja el minimo para no desproteger la version actual.'
+            );
+            process.exit(0);
+          }
+
+          config.version_android = nuevo;
+          fs.writeFileSync(ruta, JSON.stringify(config, null, 2) + '\n');
+          console.log(`version_android: ${actual} -> ${nuevo}`);
+          JS
+
+      - name: Subir el config si cambió
+        run: |
+          set -euo pipefail
+
+          if git diff --quiet -- config_app.json; then
+            echo "No hay cambios en config_app.json: nada que subir."
+            exit 0
+          fi
+
+          MENSAJE="Publicar APK: version_android = $(node -p "require('./config_app.json').version_android")"
+
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for intento in 1 2 3 4 5; do
+            git fetch --quiet origin main
+            git reset --quiet --mixed FETCH_HEAD
+            git add config_app.json
+
+            if git diff --cached --quiet; then
+              echo "El remoto ya tiene el valor nuevo: nada que subir."
+              exit 0
+            fi
+
+            git commit --quiet -m "$MENSAJE"
+
+            if git push --quiet origin HEAD:main; then
+              echo "config_app.json subido (intento $intento)."
+              exit 0
+            fi
+
+            echo "Push rechazado (intento $intento). Reintentando..."
+            sleep $((intento * 2))
+          done
+
+          echo "::error::No se pudo subir config_app.json tras 5 intentos."
+          exit 1

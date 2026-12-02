@@ -141,6 +141,36 @@ curl -X POST https://api.github.com/repos/belkaperu/json/dispatches \
   -d '{"event_type":"actualizar-agenda"}'
 ```
 
+## Publicar un APK nuevo (y que muera la versión vieja)
+
+1. Subir el APK nuevo encima de `app.apk` (Add file → Upload files). No hace falta tocar nada más.
+2. El workflow **Publicar APK (sincronizar version_android)** lee el `versionCode` del APK y
+   escribe ese número en `config_app.json → version_android` (y hace commit solo).
+3. Cada app instalada compara su propio `versionCode` con ese número:
+   - si es **menor**, avisa al abrir: *"Nueva Actualización Disponible"* (se puede posponer),
+   - **24 h después** del primer aviso pasa a *"¡Actualización Obligatoria!"*: sin botón de
+     cancelar ni opción de seguir usando la app hasta instalar la nueva.
+
+Es decir: la versión vieja deja de funcionar como máximo a los ~3 días de subir el APK
+(24 h de gracia + el momento en que el usuario abra la app y reciba el aviso).
+
+Detalles que conviene saber:
+
+- `version_android` es el **versionCode** (111, 112…), no el `versionName` (7.39.20).
+- El workflow **nunca baja** el número: si subes un APK más viejo que el publicado, solo avisa.
+  Para empujar una versión nueva, sube el `versionCode` en el `build.gradle` del proyecto y
+  compila el APK otra vez.
+- La firma tiene que ser la misma que la del APK anterior (misma keystore), o Android rechaza la
+  instalación y el aviso obligatorio dejaría al usuario sin app. Los builds `debug` de este
+  proyecto usan la keystore de debug del equipo, que es la que ya venía usando `app.apk`.
+- Revertir: sube un APK con `versionCode` **mayor** al que quedó mal (no bajar el número).
+- `_nota` en `config_app.json`: campo de documentación, la app lo ignora (Gson).
+
+Repositorio de código de la app: `belkaperu/PelisLatino-Android-*-SOLO-CODIGO` (paquete
+`dza.fut.paipo`). El `app.apk` anterior a esta publicación era otro paquete (`dza.folbol.BLABONGO`,
+v7.0 de julio-2026) que **no** tiene verificación de versión; por eso no se le puede "matar" con
+el config, simplemente se queda como app aparte.
+
 ## Nota sobre las cachés
 
 La app descarga el JSON desde `raw.githubusercontent.com`, que cachea ~5 minutos. Si tras una
