@@ -69,6 +69,36 @@ Causas encontradas (con el diagnóstico ejecutado desde un runner de GitHub):
   desde un cron externo si GitHub sigue saltándose ejecuciones.
 - Se eliminó `main.yml` (workflow inválido).
 
+## Corrida en rojo del 2-dic-2026 (conflicto al subir el JSON)
+
+Síntoma: la ejecución `545235f` terminó en **failure** con `run-scraper → Process completed with exit code 1`,
+siempre en el paso "Subir el archivo JSON actualizado al repositorio", con este log repetido 3 veces:
+
+```
+CONFLICT (content): Merge conflict in agenda_combinada.json
+error: could not apply <sha>... Agenda actualizada automáticamente
+Push falló (intento N). Reintentando...
+No se pudo subir la agenda tras 3 intentos.
+```
+
+Causa: el paso hacía `git pull --rebase origin main`. Cuando GitHub acumula corridas atrasadas del cron,
+varias arrancan desde el **mismo commit viejo** (la corrida fallida salió con un base de casi 20 h antes);
+la primera sube su JSON y las siguientes chocan con un **conflicto de contenido** en el mismo archivo.
+Un JSON generado no se puede fusionar a mano, así que `--rebase` nunca podía ganar: fallaba siempre.
+
+Qué se corrigió en `.github/workflows/actualizar_agenda.yml`:
+
+- Se eliminó `git pull --rebase`. Ahora cada corrida hace `git fetch` + `git reset --mixed FETCH_HEAD`
+  (mueve HEAD al último commit remoto **sin tocar el working tree**), recommitea el JSON recién
+  generado y hace `git push` → siempre es fast-forward, sin conflictos. Reintenta hasta 5 veces.
+- Se agregó una **protección anti-retroceso**: si el remoto ya tiene un `date_diary` más nuevo que el
+  recién generado (típico de una corrida con base vieja), no se sobreescribe y el job sale en verde.
+- `actions/checkout@v4 → v5` y `actions/setup-node@v4 → v5` (elimina el aviso de Node.js 20 deprecado;
+  los runners ya los forzaban a Node 24).
+
+Probado con una simulación local de los 4 casos: otra corrida subió el mismo día, remoto con fecha más
+nueva, sin cambios locales, y push rechazado (reintento). Los 4 pasan.
+
 ## Forzar una actualización ahora
 
 - Desde la web: **Actions → Actualizador de Agenda Automático → Run workflow**.

@@ -31,10 +31,10 @@ jobs:
 
     steps:
       - name: Descargar el repositorio actual
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Instalar Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: '22'
 
@@ -49,27 +49,78 @@ jobs:
           # Rama destino: normalmente "main"; en una rama de trabajo nunca escribe en main.
           RAMA_DESTINO: ${{ github.ref_name }}
         run: |
+          set -uo pipefail
           git config --global user.name "Agenda Bot"
           git config --global user.email "bot@agenda.com"
-          git add agenda_combinada.json
 
-          if git diff --quiet && git diff --staged --quiet; then
+          # agenda_combinada.json se genera completo en cada corrida: la versión recién
+          # scrapeada es la que debe quedar. Antes este paso hacía `git pull --rebase`, y
+          # cuando otra corrida (o una corrida atrasada con un commit base viejo) ya había
+          # subido el mismo archivo con otro contenido, el rebase moría con
+          # "CONFLICT (content): Merge conflict in agenda_combinada.json" y el job fallaba
+          # con exit code 1. Un JSON generado no se puede fusionar a mano, así que ahora
+          # se mueve HEAD al último commit remoto sin tocar el archivo generado y se
+          # commitea encima (historial lineal, push siempre fast-forward).
+          if [ -z "$(git status --porcelain -- agenda_combinada.json)" ]; then
             echo "No hay cambios nuevos en la agenda para subir."
             exit 0
           fi
 
-          git commit -m "Agenda actualizada automáticamente"
+          subido=0
+          for intento in 1 2 3 4 5; do
+            if ! git fetch origin "$RAMA_DESTINO"; then
+              echo "No se pudo leer el remoto (intento $intento). Reintentando..."
+              sleep 5
+              continue
+            fi
 
-          # Reintenta el push por si otro proceso subió cambios en paralelo.
-          for intento in 1 2 3; do
-            if git pull --rebase origin "$RAMA_DESTINO" && git push origin "HEAD:$RAMA_DESTINO"; then
-              echo "JSON actualizado subido correctamente a $RAMA_DESTINO."
+            # Nunca retroceder la agenda: si el remoto ya tiene una fecha más nueva que
+            # la que acabamos de generar, se conserva la del remoto.
+            AGENDA_REMOTA="$(mktemp)"
+            git show "FETCH_HEAD:agenda_combinada.json" > "$AGENDA_REMOTA" 2>/dev/null || rm -f "$AGENDA_REMOTA"
+            if REMOTA="$AGENDA_REMOTA" node -e '
+              const fs = require("fs");
+              const fecha = (p) => {
+                try {
+                  const j = JSON.parse(fs.readFileSync(p, "utf8"));
+                  return (j && j.data && j.data[0] && j.data[0].attributes && j.data[0].attributes.date_diary) || "";
+                } catch (e) { return ""; }
+              };
+              const remota = fecha(process.env.REMOTA);
+              const local = fecha("agenda_combinada.json");
+              process.exit(remota && local && remota > local ? 0 : 1);
+            '; then
+              echo "El remoto ya tiene una agenda más nueva; se conserva la del remoto."
+              rm -f "$AGENDA_REMOTA"
               exit 0
             fi
+            rm -f "$AGENDA_REMOTA"
+
+            if ! git reset --mixed FETCH_HEAD; then
+              echo "No se pudo actualizar la base local (intento $intento). Reintentando..."
+              sleep 5
+              continue
+            fi
+
+            git add agenda_combinada.json
+            if git diff --cached --quiet; then
+              echo "El remoto ya tiene esta misma agenda; nada que subir."
+              exit 0
+            fi
+
+            git commit -m "Agenda actualizada automáticamente"
+
+            if git push origin "HEAD:$RAMA_DESTINO"; then
+              echo "JSON actualizado subido correctamente a $RAMA_DESTINO (intento $intento)."
+              subido=1
+              break
+            fi
+
             echo "Push falló (intento $intento). Reintentando..."
-            git rebase --abort 2>/dev/null || true
             sleep 5
           done
 
-          echo "No se pudo subir la agenda tras 3 intentos."
-          exit 1
+          if [ "$subido" -ne 1 ]; then
+            echo "No se pudo subir la agenda tras varios intentos."
+            exit 1
+          fi
