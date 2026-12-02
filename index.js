@@ -1,5 +1,4 @@
 import fetch from 'node-fetch';
-import * as cheerio from 'cheerio';
 import fs from 'fs';
 
 /**
@@ -24,8 +23,14 @@ const FUENTES_AGENDA = process.env.AGENDA_URL
   ? [process.env.AGENDA_URL]
   : ['https://agenda18.com/agenda.json?v=1.12', 'https://agenda18.com/agenda.json'];
 
-// Canales extra (opcional). Se ignora silenciosamente si el sitio no responde.
-const URL_MEGADEPORTES = process.env.MEGADEPORTES_URL || 'https://megadeportesplus.su/agenda.php';
+// Canales extra (opcional). La fuente anterior (megadeportesplus.su) desapareció del DNS
+// (NXDOMAIN), así que ahora se usa la agenda pública de la18hd —la misma familia que publica
+// la agenda base— para COMPLETAR los partidos que lleguen sin ningún canal. Nunca duplica:
+// antes de añadir se compara el stream que ya traen los embeds. Se ignora si el sitio no responde.
+const FUENTES_CANALES_EXTRA = process.env.CANALES_EXTRA_URL
+  ? [process.env.CANALES_EXTRA_URL]
+  : ['https://la18hd.su/eventos/json/agenda123.json'];
+const URL_NOMBRES_CANALES = process.env.CANALES_NOMBRES_URL || 'https://la18hd.su/status.json';
 
 const TIMEOUT_MS = 20000;
 const REINTENTOS = 3;
@@ -93,7 +98,7 @@ async function pedirJson(url, { reintentos = REINTENTOS, validador = () => true 
       }
 
       if (!validador(json)) {
-        throw new Error('JSON con estructura inesperada (sin array "data")');
+        throw new Error('JSON con estructura inesperada');
       }
 
       return { ok: true, json, url };
@@ -198,84 +203,181 @@ async function descargarAgendaBase() {
 }
 
 // ---------------------------------------------------------------------------
-// Canales extra (Megadeportes)
+// Canales extra (la18hd)
 // ---------------------------------------------------------------------------
 
-function inyectarCanalesMegadeportes(partidos) {
-  let canalesAgregados = 0;
-
-  return (async () => {
+/** Slug del stream: «nba06» en 「…?stream=nba06」; si es de otra web, el último archivo. */
+function slugDeEnlace(enlace) {
+  const url = String(enlace || '');
+  const porQuery = /[?&]stream=([^&#]+)/.exec(url);
+  if (porQuery) {
     try {
-      console.log('🔎 Intentando cargar canales extra (Megadeportes)...');
-      const respuesta = await fetchConTimeout(URL_MEGADEPORTES, { headers: HEADERS_BROWSER }, 12000);
-      if (!respuesta.ok) {
-        throw new Error(`HTTP ${respuesta.status} ${respuesta.statusText || ''}`.trim());
+      return decodeURIComponent(porQuery[1]).toLowerCase();
+    } catch {
+      return porQuery[1].toLowerCase();
+    }
+  }
+  const porArchivo = /([a-z0-9_-]+)\.(?:html?|php)(?:[?#].*)?$/i.exec(url);
+  return porArchivo ? porArchivo[1].toLowerCase() : '';
+}
+
+/** Siglas que deben quedar en mayúsculas al construir un nombre de canal. */
+const SIGLAS_CANAL = new Set([
+  'nba', 'nhl', 'mlb', 'nfl', 'ncaa', 'ufc', 'wwe', 'espn', 'fox', 'tnt', 'tbs', 'abc', 'cbs', 'nbc',
+  'dsports', 'dazn', 'bein', 'tyc', 'tvc', 'rcn', 'caracol', 'afc', 'nfc', 'f1', 'motogp'
+]);
+
+/** «disney12» → «Disney 12», «nba06» → «NBA 06» (para cuando el nombre no está en status.json). */
+function nombreBonito(slug) {
+  return String(slug)
+    .replace(/_/g, ' ')
+    .replace(/([a-z])(\d+)$/i, '$1 $2')
+    .split(' ')
+    .filter(Boolean)
+    .map((parte) =>
+      SIGLAS_CANAL.has(parte.toLowerCase())
+        ? parte.toUpperCase()
+        : parte.charAt(0).toUpperCase() + parte.slice(1).toLowerCase()
+    )
+    .join(' ');
+}
+
+/**
+ * Streams que ya traen los embeds de la agenda base. Los de agenda18 vienen envueltos en
+ * 「/embed/eventos.html?r=<base64>」, así que hay que decodificar el parámetro para ver el
+ * stream real y no duplicar el mismo canal.
+ */
+function slugsYaPresentes(embeds) {
+  const slugs = new Set();
+
+  for (const embed of embeds || []) {
+    const iframe = embed?.attributes?.embed_iframe || '';
+    const candidatos = [iframe];
+
+    const envuelto = /[?&]r=([^&#]+)/.exec(iframe);
+    if (envuelto) {
+      try {
+        candidatos.push(Buffer.from(decodeURIComponent(envuelto[1]), 'base64').toString('utf-8'));
+      } catch {
+        // base64 inválido: se sigue con la URL tal cual
       }
-
-      const $ = cheerio.load(await respuesta.text());
-      const elementosPartidos = $('.menu li, .menu > li').filter((i, el) => $(el).find('ul').length > 0);
-
-      elementosPartidos.each((i, elementoPartido) => {
-        const textoPartidoMega = $(elementoPartido).find('> a').first().text().trim();
-        if (!textoPartidoMega) return;
-        if (textoPartidoMega.toLowerCase().includes('ver canales') || textoPartidoMega.length < 5) return;
-
-        let mejorCoincidencia = null;
-        let scoreMaximo = 0.45;
-
-        partidos.forEach((partido) => {
-          const atributos = partido.attributes;
-          if (!atributos || !atributos.diary_description) return;
-          const score = calcularSimilitud(textoPartidoMega, atributos.diary_description);
-          if (score > scoreMaximo) {
-            scoreMaximo = score;
-            mejorCoincidencia = partido;
-          }
-        });
-
-        if (!mejorCoincidencia) return;
-
-        const atributos = mejorCoincidencia.attributes;
-        if (!atributos.embeds) atributos.embeds = { data: [] };
-        if (!Array.isArray(atributos.embeds.data)) atributos.embeds.data = [];
-
-        console.log(`🎯 [MATCH ${(scoreMaximo * 100).toFixed(0)}%] "${textoPartidoMega}" ➔ "${atributos.diary_description}"`);
-
-        $(elementoPartido)
-          .find('ul li a, ul li span a')
-          .each((j, linkCanal) => {
-            const clonLink = $(linkCanal).clone();
-            clonLink.find('span').remove();
-
-            let textoCanal = clonLink.text().trim();
-            const enlace = $(linkCanal).attr('href');
-            if (!textoCanal || !enlace || enlace === '#') return;
-
-            textoCanal = textoCanal
-              .replace(/megadeportes/gi, '')
-              .replace(/[-|()]/g, '')
-              .trim();
-
-            const yaExiste = atributos.embeds.data.some((emb) => emb?.attributes?.embed_iframe === enlace);
-            if (yaExiste) return;
-
-            atributos.embeds.data.push({
-              id: Date.now() % 100000 + Math.floor(Math.random() * 1000),
-              attributes: {
-                embed_name: textoCanal,
-                idioma: 'Español/Alternativo',
-                embed_iframe: enlace
-              }
-            });
-            canalesAgregados++;
-          });
-      });
-    } catch (error) {
-      console.warn(`⚠️ Canales extra no disponibles (${error.message}). Se continúa con la agenda base.`);
     }
 
-    return canalesAgregados;
-  })();
+    for (const candidato of candidatos) {
+      const slug = slugDeEnlace(candidato);
+      if (slug) slugs.add(slug);
+    }
+  }
+
+  return slugs;
+}
+
+/** Mapa slug → nombre de canal publicado en status.json ({} si no responde). */
+async function cargarNombresCanales() {
+  try {
+    const respuesta = await fetchConTimeout(
+      URL_NOMBRES_CANALES,
+      { headers: { ...HEADERS_BROWSER, Accept: 'application/json,*/*' } },
+      10000
+    );
+    if (!respuesta.ok) return {};
+
+    const datos = await respuesta.json();
+    const nombres = {};
+
+    for (const pais of Object.keys(datos || {})) {
+      const canales = Array.isArray(datos[pais]) ? datos[pais] : [];
+      for (const canal of canales) {
+        const slug = slugDeEnlace(canal?.Link);
+        if (slug && canal?.Canal) nombres[slug] = canal.Canal;
+      }
+    }
+
+    return nombres;
+  } catch {
+    return {};
+  }
+}
+
+/** Agenda de canales extra (array de eventos) de la primera fuente que responda. */
+async function cargarAgendaCanalesExtra() {
+  for (const url of FUENTES_CANALES_EXTRA) {
+    const resultado = await pedirJson(url, { reintentos: 1, validador: (json) => Array.isArray(json) });
+    if (resultado.ok) {
+      console.log(`✅ Canales extra: ${resultado.json.length} eventos desde ${url}`);
+      return resultado.json;
+    }
+    console.warn(`   ✖ Canales extra no disponibles en ${url} → ${resultado.error?.message || 'error'}`);
+  }
+
+  return null;
+}
+
+/**
+ * Completa con un canal los partidos que lleguen SIN ningún embed. No duplica: si el stream
+ * ya está en el partido, se salta. Si algo falla, se conserva la agenda base tal cual.
+ */
+async function completarCanalesFaltantes(partidos) {
+  try {
+    console.log('🔎 Buscando canales extra...');
+    const eventos = await cargarAgendaCanalesExtra();
+
+    if (!eventos || eventos.length === 0) {
+      console.log('ℹ️ Sin canales extra: se conserva lo que trae la agenda base.');
+      return 0;
+    }
+
+    const nombres = await cargarNombresCanales();
+    let agregados = 0;
+
+    for (const partido of partidos) {
+      const atributos = partido?.attributes;
+      if (!atributos?.diary_description) continue;
+      if (!atributos.embeds || !Array.isArray(atributos.embeds.data)) atributos.embeds = { data: [] };
+
+      const yaPresentes = slugsYaPresentes(atributos.embeds.data);
+
+      let mejorEvento = null;
+      let mejorScore = 0.6;
+
+      for (const evento of eventos) {
+        if (!evento?.link || !evento?.title) continue;
+        // Si ambos traen fecha, deben coincidir: evita enganchar el partido de otro día.
+        if (evento.date && atributos.date_diary && evento.date !== atributos.date_diary) continue;
+
+        const score = calcularSimilitud(evento.title, atributos.diary_description);
+        if (score > mejorScore) {
+          mejorScore = score;
+          mejorEvento = evento;
+        }
+      }
+
+      if (!mejorEvento) continue;
+
+      const slug = slugDeEnlace(mejorEvento.link);
+      if (!slug || yaPresentes.has(slug)) continue;
+
+      const nombreCanal = nombres[slug] || nombreBonito(slug);
+      atributos.embeds.data.push({
+        id: Date.now() % 100000 + Math.floor(Math.random() * 1000),
+        attributes: {
+          embed_name: nombreCanal,
+          idioma: mejorEvento.language || 'Español/Alternativo',
+          embed_iframe: mejorEvento.link
+        }
+      });
+
+      agregados++;
+      console.log(
+        `🎯 [${(mejorScore * 100).toFixed(0)}%] "${nombreCanal}" añadido a "${atributos.diary_description}"`
+      );
+    }
+
+    return agregados;
+  } catch (error) {
+    console.warn(`⚠️ Canales extra no disponibles (${error.message}). Se continúa con la agenda base.`);
+    return 0;
+  }
 }
 
 // ---------------------------------------------------------------------------
@@ -351,8 +453,8 @@ async function combinarAgendas() {
   console.log(`📅 Partidos recibidos: ${agenda.data.length} → ${resumen(agenda)}`);
 
   if (agenda.data.length > 0) {
-    const canales = await inyectarCanalesMegadeportes(agenda.data);
-    console.log(`🎉 Se inyectaron ${canales} canales extra.`);
+    const canales = await completarCanalesFaltantes(agenda.data);
+    console.log(`🎉 Se añadieron ${canales} canales extra.`);
   } else {
     // Agenda legítimamente vacía (la fuente sólo publica el día en curso).
     // Se escribe vacía para no seguir mostrando los partidos de ayer.

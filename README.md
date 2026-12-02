@@ -99,6 +99,36 @@ Qué se corrigió en `.github/workflows/actualizar_agenda.yml`:
 Probado con una simulación local de los 4 casos: otra corrida subió el mismo día, remoto con fecha más
 nueva, sin cambios locales, y push rechazado (reintento). Los 4 pasan.
 
+## Canales extra del 2-dic-2026 (Megadeportes muerto → la18hd)
+
+Síntoma: en cada corrida el log decía `⚠️ Canales extra no disponibles (getaddrinfo ENOTFOUND
+megadeportesplus.su)`. La función nunca aportó nada: en las últimas **25 corridas, 0 canales** con la
+etiqueta `Español/Alternativo`.
+
+Diagnóstico:
+
+- `megadeportesplus.su` ya **no existe en el DNS** (NXDOMAIN también consultando Cloudflare y Google,
+  no es bloqueo del ISP). Los dominios vecinos están parkeados (`megadeportesplus.lat` responde con
+  `router.parklogic.com`, `megadeportes.tv` con un interstitial "Redirecting…"). No hay reemplazo.
+- Sus datos ya estaban duplicados: `agenda18.com/agenda.json` es un **espejo de la18hd** (mismos
+  partidos, mismas horas, 1:1) y **ya trae un canal por partido** dentro de `embeds.data`, codificado
+  en base64 en `/embed/eventos.html?r=...`. Por eso el paso viejo no añadía nada útil.
+
+Qué se cambió en `index.js`:
+
+- Se eliminó el scraper de Megadeportes (y la dependencia `cheerio`, que sólo servía para él).
+- Los "canales extra" ahora **rellenan huecos** con la agenda pública y viva de la18hd
+  (`https://la18hd.su/eventos/json/agenda123.json`, nombres en `https://la18hd.su/status.json`):
+  si un partido llega **sin ningún canal**, se le añade el suyo. Si ya trae el mismo stream —aunque
+  venga envuelto en base64— **no se duplica**: se decodifica el `?r=` y se comparan los slugs
+  (`nba06`, `disney12`…).
+- Si la fuente de canales extra falla, se conserva la agenda base y el job sale igual en verde.
+- Variables nuevas (sólo para pruebas): `CANALES_EXTRA_URL`, `CANALES_NOMBRES_URL`.
+
+Probado: (1) partido sin canales → recibe `NBA 06` / `Disney 12` con su idioma; (2) partido con el
+mismo stream en base64 → no se duplica; (3) partido sin equivalente en la fuente → no se inventa nada;
+(4) corrida real contra agenda18 + la18hd → mismo JSON, 0 duplicados.
+
 ## Forzar una actualización ahora
 
 - Desde la web: **Actions → Actualizador de Agenda Automático → Run workflow**.
@@ -123,9 +153,10 @@ npm install
 AGENDA_ARCHIVO=/tmp/salida.json \
 AGENDA_URL=http://127.0.0.1:8099/agenda.json \
 CONFIG_URL=http://127.0.0.1:8099/config.js \
-MEGADEPORTES_URL=http://127.0.0.1:8099/nada \
+CANALES_EXTRA_URL=http://127.0.0.1:8099/nada \
+CANALES_NOMBRES_URL=http://127.0.0.1:8099/nada \
 node index.js
 ```
 
-Variables opcionales (sólo para pruebas): `AGENDA_URL`, `CONFIG_URL`, `MEGADEPORTES_URL`,
-`AGENDA_ARCHIVO`. En producción no se define ninguna y se usan las URLs reales.
+Variables opcionales (sólo para pruebas): `AGENDA_URL`, `CONFIG_URL`, `CANALES_EXTRA_URL`,
+`CANALES_NOMBRES_URL`, `AGENDA_ARCHIVO`. En producción no se define ninguna y se usan las URLs reales.
