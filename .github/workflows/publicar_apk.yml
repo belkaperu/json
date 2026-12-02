@@ -84,7 +84,13 @@ jobs:
           const fs = require('fs');
 
           const ruta = 'config_app.json';
-          const config = JSON.parse(fs.readFileSync(ruta, 'utf8'));
+
+          // JSON.parse rechaza el BOM (Windows lo mete al guardar con Notepad/PowerShell):
+          // se quita antes de parsear y el archivo se reescribe siempre limpio.
+          let texto = fs.readFileSync(ruta, 'utf8');
+          if (texto.charCodeAt(0) === 0xfeff) texto = texto.slice(1);
+
+          const config = JSON.parse(texto);
           const nuevo = Number(process.env.VERSION_CODE);
           const actual = Number(config.version_android) || 0;
 

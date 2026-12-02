@@ -1,5 +1,5 @@
-﻿{
-  "_nota": "version_android = versionCode del APK publicado en app.apk. Si la app instalada tiene un versionCode menor, avisa y a las 24 h fuerza la actualizaciÃ³n. El workflow publicar_apk.yml lo actualiza solo al subir un app.apk nuevo.",
+{
+  "_nota": "version_android = versionCode del APK publicado en app.apk. Si la app instalada tiene un versionCode menor, avisa y a las 24 h fuerza la actualizacion. El workflow publicar_apk.yml lo actualiza solo al subir un app.apk nuevo.",
   "version_android": 110,
   "link_actualizacion": "https://raw.githubusercontent.com/belkaperu/json/main/app.apk"
 }
