@@ -1,22 +1,30 @@
 {
   "data": [
     {
-      "id": 46147,
+      "id": 46180,
       "attributes": {
-        "diary_description": "NHL: Ottawa Senators vs Buffalo Sabres",
-        "diary_hour": "14:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:19.145Z",
-        "updatedAt": "2026-12-14T14:24:47.184Z",
-        "publishedAt": "2026-12-14T14:24:47.215Z",
+        "diary_description": "Pro League: Al-Hazm vs Al-Qadisiyah FC",
+        "diary_hour": "09:50:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:33.972Z",
+        "updatedAt": "2026-12-15T12:37:25.277Z",
+        "publishedAt": "2026-12-15T12:37:25.317Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 835,
+              "id": 288,
               "attributes": {
-                "embed_name": "Disney+",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTM=",
+                "embed_name": "FOX Deportes",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWZveGRlcG9ydGVz",
+                "idioma": "Español"
+              }
+            },
+            {
+              "id": 1758,
+              "attributes": {
+                "embed_name": "FOX Deportes | Móvil",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9mb3hkZXBvcnRlc3R2Lmh0bWw=",
                 "idioma": "Español"
               }
             }
@@ -24,45 +32,45 @@
         },
         "country": {
           "data": {
-            "id": 42,
+            "id": 24,
             "attributes": {
-              "name": "NHL",
-              "createdAt": "2023-12-27T15:19:09.753Z",
-              "updatedAt": "2026-10-05T20:42:15.144Z",
-              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "name": "Arabia Saudita",
+              "createdAt": "2023-11-24T12:55:08.381Z",
+              "updatedAt": "2026-10-05T20:42:00.065Z",
+              "publishedAt": "2023-11-24T12:55:09.649Z",
               "image": {
                 "data": {
-                  "id": 571,
+                  "id": 452,
                   "attributes": {
-                    "name": "NHL.png",
-                    "alternativeText": "NHL",
-                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "name": "Arabia Saudita.png",
+                    "alternativeText": "Arabia Saudita",
+                    "caption": "sync:4838e0dce9c6e80d69b74a029f547348",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
-                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "url": "/uploads/thumbnail_Arabia_Saudita_ac75bad30d.png",
+                        "hash": "thumbnail_Arabia_Saudita_ac75bad30d",
                         "mime": "image/png",
-                        "name": "thumbnail_NHL.png",
+                        "name": "thumbnail_Arabia Saudita.png",
                         "path": null,
-                        "size": 19.71,
+                        "size": 10.67,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 19712
+                        "sizeInBytes": 10669
                       }
                     },
-                    "hash": "NHL_a792e23ddd",
+                    "hash": "Arabia_Saudita_ac75bad30d",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 10.27,
-                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "size": 2.35,
+                    "url": "/uploads/Arabia_Saudita_ac75bad30d.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:15.134Z",
-                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "createdAt": "2026-10-05T20:42:00.053Z",
+                    "updatedAt": "2026-10-05T20:42:00.053Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -71,6 +79,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -78,22 +87,108 @@
       }
     },
     {
-      "id": 46130,
+      "id": 46181,
       "attributes": {
-        "diary_description": "Segunda División: Eldense vs FC Andorra",
-        "diary_hour": "14:30:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:45.098Z",
-        "updatedAt": "2026-12-14T12:46:13.461Z",
-        "publishedAt": "2026-12-14T12:46:13.490Z",
+        "diary_description": "Pro League: Al-Ahli Jeddah vs Al-Ettifaq",
+        "diary_hour": "12:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:34.953Z",
+        "updatedAt": "2026-12-15T12:37:31.717Z",
+        "publishedAt": "2026-12-15T12:37:31.747Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 522,
+              "id": 607,
               "attributes": {
-                "embed_name": "LaLiga TV Hypermotion ",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWh5cGVybW90aW9uMQ==",
+                "embed_name": "Fox Sports 2 USA",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWZveHNwb3J0czJfdXNh",
+                "idioma": "Español"
+              }
+            },
+            {
+              "id": 799,
+              "attributes": {
+                "embed_name": "SporTV",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPXNwb3J0dg==",
+                "idioma": "Portugués"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 24,
+            "attributes": {
+              "name": "Arabia Saudita",
+              "createdAt": "2023-11-24T12:55:08.381Z",
+              "updatedAt": "2026-10-05T20:42:00.065Z",
+              "publishedAt": "2023-11-24T12:55:09.649Z",
+              "image": {
+                "data": {
+                  "id": 452,
+                  "attributes": {
+                    "name": "Arabia Saudita.png",
+                    "alternativeText": "Arabia Saudita",
+                    "caption": "sync:4838e0dce9c6e80d69b74a029f547348",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_Arabia_Saudita_ac75bad30d.png",
+                        "hash": "thumbnail_Arabia_Saudita_ac75bad30d",
+                        "mime": "image/png",
+                        "name": "thumbnail_Arabia Saudita.png",
+                        "path": null,
+                        "size": 10.67,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 10669
+                      }
+                    },
+                    "hash": "Arabia_Saudita_ac75bad30d",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 2.35,
+                    "url": "/uploads/Arabia_Saudita_ac75bad30d.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:00.053Z",
+                    "updatedAt": "2026-10-05T20:42:00.053Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46171,
+      "attributes": {
+        "diary_description": "Copa del Rey: Europa Fc vs Malaga",
+        "diary_hour": "13:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:17.901Z",
+        "updatedAt": "2026-12-15T12:30:53.873Z",
+        "publishedAt": "2026-12-15T12:30:53.909Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 834,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTI=",
                 "idioma": "Español"
               }
             }
@@ -148,6 +243,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -155,38 +251,22 @@
       }
     },
     {
-      "id": 46127,
+      "id": 46172,
       "attributes": {
-        "diary_description": "Serie A: Juventus vs Monza",
-        "diary_hour": "14:45:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:04.234Z",
-        "updatedAt": "2026-12-14T12:45:11.446Z",
-        "publishedAt": "2026-12-14T12:45:11.488Z",
+        "diary_description": "Copa del Rey: Zamora vs Real Betis",
+        "diary_hour": "13:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:18.845Z",
+        "updatedAt": "2026-12-15T12:31:34.528Z",
+        "publishedAt": "2026-12-15T12:31:34.564Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 645,
-              "attributes": {
-                "embed_name": "ESPN5",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG41",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 827,
+              "id": 835,
               "attributes": {
                 "embed_name": "Disney+",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTQ=",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1737,
-              "attributes": {
-                "embed_name": "ESPN5 Movil",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9lc3BuNXR2Lmh0bWw=",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTM=",
                 "idioma": "Español"
               }
             }
@@ -194,45 +274,45 @@
         },
         "country": {
           "data": {
-            "id": 9,
+            "id": 7,
             "attributes": {
-              "name": "Italia",
-              "createdAt": "2023-11-22T15:35:39.269Z",
-              "updatedAt": "2026-10-05T20:42:11.420Z",
-              "publishedAt": "2023-11-22T15:35:40.668Z",
+              "name": "España",
+              "createdAt": "2023-11-22T15:34:02.037Z",
+              "updatedAt": "2026-10-05T20:42:07.445Z",
+              "publishedAt": "2023-11-22T15:34:03.379Z",
               "image": {
                 "data": {
-                  "id": 541,
+                  "id": 509,
                   "attributes": {
-                    "name": "Italia.png",
-                    "alternativeText": "Italia",
-                    "caption": "sync:cfa0bdb236d7346a1b40075c13831d08",
+                    "name": "España.png",
+                    "alternativeText": "España",
+                    "caption": "sync:263f84126e8dc08965ad6b9e5fcbc074",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_Italia_3e5bd06494.png",
-                        "hash": "thumbnail_Italia_3e5bd06494",
+                        "url": "/uploads/thumbnail_Espana_795e076624.png",
+                        "hash": "thumbnail_Espana_795e076624",
                         "mime": "image/png",
-                        "name": "thumbnail_Italia.png",
+                        "name": "thumbnail_España.png",
                         "path": null,
-                        "size": 5.67,
+                        "size": 10.94,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 5669
+                        "sizeInBytes": 10942
                       }
                     },
-                    "hash": "Italia_3e5bd06494",
+                    "hash": "Espana_795e076624",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 1.67,
-                    "url": "/uploads/Italia_3e5bd06494.png",
+                    "size": 2.49,
+                    "url": "/uploads/Espana_795e076624.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:11.410Z",
-                    "updatedAt": "2026-10-05T20:42:11.410Z",
+                    "createdAt": "2026-10-05T20:42:07.436Z",
+                    "updatedAt": "2026-10-05T20:42:07.436Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -241,6 +321,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -248,46 +329,202 @@
       }
     },
     {
-      "id": 46129,
+      "id": 46173,
       "attributes": {
-        "diary_description": "LaLiga: Espanyol vs Celta de Vigo",
+        "diary_description": "Copa del Rey: Antequera vs Villarreal",
         "diary_hour": "15:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:43.998Z",
-        "updatedAt": "2026-12-14T12:46:09.696Z",
-        "publishedAt": "2026-12-14T12:46:09.739Z",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:20.266Z",
+        "updatedAt": "2026-12-15T12:32:36.274Z",
+        "publishedAt": "2026-12-15T12:32:36.313Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 1252,
+              "id": 849,
               "attributes": {
-                "embed_name": "Dsports AR",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09ZHNwb3J0c2Fy",
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTY=",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "España",
+              "createdAt": "2023-11-22T15:34:02.037Z",
+              "updatedAt": "2026-10-05T20:42:07.445Z",
+              "publishedAt": "2023-11-22T15:34:03.379Z",
+              "image": {
+                "data": {
+                  "id": 509,
+                  "attributes": {
+                    "name": "España.png",
+                    "alternativeText": "España",
+                    "caption": "sync:263f84126e8dc08965ad6b9e5fcbc074",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_Espana_795e076624.png",
+                        "hash": "thumbnail_Espana_795e076624",
+                        "mime": "image/png",
+                        "name": "thumbnail_España.png",
+                        "path": null,
+                        "size": 10.94,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 10942
+                      }
+                    },
+                    "hash": "Espana_795e076624",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 2.49,
+                    "url": "/uploads/Espana_795e076624.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:07.436Z",
+                    "updatedAt": "2026-10-05T20:42:07.436Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46174,
+      "attributes": {
+        "diary_description": "Copa del Rey: FC Cartagena vs Sevilla",
+        "diary_hour": "15:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:20.927Z",
+        "updatedAt": "2026-12-15T12:33:44.866Z",
+        "publishedAt": "2026-12-15T12:33:44.906Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 846,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTc=",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 7,
+            "attributes": {
+              "name": "España",
+              "createdAt": "2023-11-22T15:34:02.037Z",
+              "updatedAt": "2026-10-05T20:42:07.445Z",
+              "publishedAt": "2023-11-22T15:34:03.379Z",
+              "image": {
+                "data": {
+                  "id": 509,
+                  "attributes": {
+                    "name": "España.png",
+                    "alternativeText": "España",
+                    "caption": "sync:263f84126e8dc08965ad6b9e5fcbc074",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_Espana_795e076624.png",
+                        "hash": "thumbnail_Espana_795e076624",
+                        "mime": "image/png",
+                        "name": "thumbnail_España.png",
+                        "path": null,
+                        "size": 10.94,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 10942
+                      }
+                    },
+                    "hash": "Espana_795e076624",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 2.49,
+                    "url": "/uploads/Espana_795e076624.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:07.436Z",
+                    "updatedAt": "2026-10-05T20:42:07.436Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46176,
+      "attributes": {
+        "diary_description": "Copa del Rey: Zaragoza vs Barcelona",
+        "diary_hour": "15:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:21.510Z",
+        "updatedAt": "2026-12-15T12:35:35.523Z",
+        "publishedAt": "2026-12-15T12:35:35.574Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1545,
+              "attributes": {
+                "embed_name": "LA1TV",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9mdWJvbGF6by5jb20vZHJtL2xhMXR2ZS5waHA=",
                 "idioma": "Español"
               }
             },
             {
-              "id": 1410,
+              "id": 640,
               "attributes": {
-                "embed_name": "Dsports | OP2",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHNfb3Ay",
+                "embed_name": "ESPN2",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG4y",
                 "idioma": "Español"
               }
             },
             {
-              "id": 1755,
+              "id": 831,
               "attributes": {
-                "embed_name": "Dsports Movil",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9kc3BvcnRzdHYuaHRtbA==",
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTU=",
                 "idioma": "Español"
               }
             },
             {
-              "id": 644,
+              "id": 1738,
               "attributes": {
-                "embed_name": "Dsports",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHM=",
+                "embed_name": "ESPN2 Movil",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9lc3BuMnR2Lmh0bWw=",
                 "idioma": "Español"
               }
             },
@@ -350,6 +587,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -357,14 +595,14 @@
       }
     },
     {
-      "id": 46128,
+      "id": 46177,
       "attributes": {
-        "diary_description": "Premier League: Hull City vs Tottenham",
+        "diary_description": "League Cup: Manchester City vs Bradford",
         "diary_hour": "15:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:16.854Z",
-        "updatedAt": "2026-12-14T12:45:53.062Z",
-        "publishedAt": "2026-12-14T12:45:53.099Z",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:26.965Z",
+        "updatedAt": "2026-12-15T12:35:46.311Z",
+        "publishedAt": "2026-12-15T12:35:46.360Z",
         "destacado": false,
         "embeds": {
           "data": [
@@ -377,10 +615,10 @@
               }
             },
             {
-              "id": 831,
+              "id": 827,
               "attributes": {
                 "embed_name": "Disney+",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTU=",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTQ=",
                 "idioma": "Español"
               }
             },
@@ -393,10 +631,10 @@
               }
             },
             {
-              "id": 790,
+              "id": 310,
               "attributes": {
-                "embed_name": "Universo",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPXVuaXZlcnNv",
+                "embed_name": "ESPN2 MX",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG4ybXg=",
                 "idioma": "Español"
               }
             }
@@ -451,6 +689,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -458,54 +697,46 @@
       }
     },
     {
-      "id": 46131,
+      "id": 46178,
       "attributes": {
-        "diary_description": "Primeira Liga: Benfica vs Sporting de Braga",
-        "diary_hour": "15:15:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:51.997Z",
-        "updatedAt": "2026-12-14T12:46:43.778Z",
-        "publishedAt": "2026-12-14T12:46:43.827Z",
+        "diary_description": "Coppa Italia: Bologna vs Palermo",
+        "diary_hour": "15:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:29.230Z",
+        "updatedAt": "2026-12-15T12:36:06.463Z",
+        "publishedAt": "2026-12-15T12:36:06.511Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 1468,
+              "id": 1252,
               "attributes": {
-                "embed_name": "Dsports 2",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHMy",
+                "embed_name": "Dsports AR",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09ZHNwb3J0c2Fy",
                 "idioma": "Español"
               }
             },
             {
-              "id": 1575,
+              "id": 1410,
               "attributes": {
-                "embed_name": "Dsports 2 | OP2",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHMyX29wMg==",
+                "embed_name": "Dsports | OP2",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHNfb3Ay",
                 "idioma": "Español"
               }
             },
             {
-              "id": 1754,
+              "id": 1755,
               "attributes": {
-                "embed_name": "Dsports 2 Movil",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9kc3BvcnRzMi5odG1s",
+                "embed_name": "Dsports Movil",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9zdzMuaHRtbD9nZXQ9aHR0cHM6Ly93d3cuZ29scGVydXR2Lnh5ei9yZXByby9kc3BvcnRzdHYuaHRtbA==",
                 "idioma": "Español"
               }
             },
             {
-              "id": 1204,
+              "id": 644,
               "attributes": {
-                "embed_name": "BeIN Sports Ñ",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWJlaW5zcG9ydGVz",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1565,
-              "attributes": {
-                "embed_name": "Claro Sports HD",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9mdWJvbGF6by5jb20vZHJtL2NsYXJvc3BvcnRzMS5waHA=",
+                "embed_name": "Dsports",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRzcG9ydHM=",
                 "idioma": "Español"
               }
             }
@@ -513,45 +744,45 @@
         },
         "country": {
           "data": {
-            "id": 25,
+            "id": 9,
             "attributes": {
-              "name": "Portugal",
-              "createdAt": "2023-11-24T13:52:13.028Z",
-              "updatedAt": "2026-10-05T20:42:16.734Z",
-              "publishedAt": "2023-11-24T13:52:35.436Z",
+              "name": "Italia",
+              "createdAt": "2023-11-22T15:35:39.269Z",
+              "updatedAt": "2026-10-05T20:42:11.420Z",
+              "publishedAt": "2023-11-22T15:35:40.668Z",
               "image": {
                 "data": {
-                  "id": 584,
+                  "id": 541,
                   "attributes": {
-                    "name": "Portugal.png",
-                    "alternativeText": "Portugal",
-                    "caption": "sync:8c1ae0985aa7b4895ca5435d77c1a02b",
+                    "name": "Italia.png",
+                    "alternativeText": "Italia",
+                    "caption": "sync:cfa0bdb236d7346a1b40075c13831d08",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_Portugal_f1ff6a0e7f.png",
-                        "hash": "thumbnail_Portugal_f1ff6a0e7f",
+                        "url": "/uploads/thumbnail_Italia_3e5bd06494.png",
+                        "hash": "thumbnail_Italia_3e5bd06494",
                         "mime": "image/png",
-                        "name": "thumbnail_Portugal.png",
+                        "name": "thumbnail_Italia.png",
                         "path": null,
-                        "size": 7.78,
+                        "size": 5.67,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 7780
+                        "sizeInBytes": 5669
                       }
                     },
-                    "hash": "Portugal_f1ff6a0e7f",
+                    "hash": "Italia_3e5bd06494",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 2.06,
-                    "url": "/uploads/Portugal_f1ff6a0e7f.png",
+                    "size": 1.67,
+                    "url": "/uploads/Italia_3e5bd06494.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:16.724Z",
-                    "updatedAt": "2026-10-05T20:42:16.724Z",
+                    "createdAt": "2026-10-05T20:42:11.410Z",
+                    "updatedAt": "2026-10-05T20:42:11.410Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -560,6 +791,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -567,285 +799,22 @@
       }
     },
     {
-      "id": 46132,
+      "id": 46193,
       "attributes": {
-        "diary_description": "Primera División de Chile: Universidad Católica vs Everton de Viña del Mar",
-        "diary_hour": "18:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:38:59.192Z",
-        "updatedAt": "2026-12-14T12:47:03.427Z",
-        "publishedAt": "2026-12-14T12:47:03.468Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1843,
-              "attributes": {
-                "embed_name": "MAX 01",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW1heDE=",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 624,
-              "attributes": {
-                "embed_name": "TNT Sports Premiun CL",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPXRudHNwb3J0c2NoaWxl",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1554,
-              "attributes": {
-                "embed_name": "TNT Sports Premium CL Movil",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly93d3cudGFyamV0YXJvaml0YS54eXovc3czLmh0bWw/Z2V0PWh0dHBzOi8vd3d3LnRhcmpldGFyb2ppdGEueHl6L3JlcHJvL3RudGNoaWxlLmh0bWw=",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 12,
-            "attributes": {
-              "name": "Chile",
-              "createdAt": "2023-11-22T15:42:40.655Z",
-              "updatedAt": "2026-10-05T20:42:03.418Z",
-              "publishedAt": "2023-11-22T15:42:42.314Z",
-              "image": {
-                "data": {
-                  "id": 478,
-                  "attributes": {
-                    "name": "Chile.png",
-                    "alternativeText": "Chile",
-                    "caption": "sync:ea5c8f5b3ba603e61d65d2294628ed82",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_Chile_5f395e29f7.png",
-                        "hash": "thumbnail_Chile_5f395e29f7",
-                        "mime": "image/png",
-                        "name": "thumbnail_Chile.png",
-                        "path": null,
-                        "size": 7.41,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 7412
-                      }
-                    },
-                    "hash": "Chile_5f395e29f7",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 2.04,
-                    "url": "/uploads/Chile_5f395e29f7.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:03.406Z",
-                    "updatedAt": "2026-10-05T20:42:03.406Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46135,
-      "attributes": {
-        "diary_description": "NBA: Charlotte Hornets vs Toronto Raptors",
+        "diary_description": "NHL: New Jersey Devils vs New York Rangers",
         "diary_hour": "19:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:00.522Z",
-        "updatedAt": "2026-12-14T12:47:19.024Z",
-        "publishedAt": "2026-12-14T12:47:19.053Z",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:39.357Z",
+        "updatedAt": "2026-12-15T12:37:51.073Z",
+        "publishedAt": "2026-12-15T12:37:51.107Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 1793,
-              "attributes": {
-                "embed_name": "NBA 03",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTAz",
-                "idioma": "Inglés"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46136,
-      "attributes": {
-        "diary_description": "NBA: Detroit Pistons vs Brooklyn Nets",
-        "diary_hour": "19:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:01.239Z",
-        "updatedAt": "2026-12-14T12:47:23.071Z",
-        "publishedAt": "2026-12-14T12:47:23.100Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1791,
-              "attributes": {
-                "embed_name": "NBA 01",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTAx",
-                "idioma": "Inglés"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46137,
-      "attributes": {
-        "diary_description": "NBA: Orlando Magic vs Philadelphia 76ers",
-        "diary_hour": "19:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:01.832Z",
-        "updatedAt": "2026-12-14T12:47:27.440Z",
-        "publishedAt": "2026-12-14T12:47:27.473Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 849,
+              "id": 933,
               "attributes": {
                 "embed_name": "Disney+",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTY=",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1792,
-              "attributes": {
-                "embed_name": "NBA 02",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTAy",
-                "idioma": "Inglés"
-              }
-            },
-            {
-              "id": 310,
-              "attributes": {
-                "embed_name": "ESPN2 MX",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG4ybXg=",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTEz",
                 "idioma": "Español"
               }
             }
@@ -853,45 +822,45 @@
         },
         "country": {
           "data": {
-            "id": 4,
+            "id": 42,
             "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
               "image": {
                 "data": {
-                  "id": 569,
+                  "id": 571,
                   "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
                         "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
+                        "name": "thumbnail_NHL.png",
                         "path": null,
-                        "size": 10.36,
+                        "size": 19.71,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 10359
+                        "sizeInBytes": 19712
                       }
                     },
-                    "hash": "NBA_c1f26796ba",
+                    "hash": "NHL_a792e23ddd",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -900,6 +869,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -907,68 +877,68 @@
       }
     },
     {
-      "id": 46138,
+      "id": 46194,
       "attributes": {
-        "diary_description": "NBA: Boston Celtics vs Washington Wizards",
-        "diary_hour": "19:30:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:02.334Z",
-        "updatedAt": "2026-12-14T14:23:27.903Z",
-        "publishedAt": "2026-12-14T14:23:27.935Z",
+        "diary_description": "NHL: Pittsburgh Penguins vs Tampa Bay Lightning",
+        "diary_hour": "19:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:39.911Z",
+        "updatedAt": "2026-12-15T12:37:56.454Z",
+        "publishedAt": "2026-12-15T12:37:56.489Z",
         "destacado": false,
         "embeds": {
           "data": [
             {
-              "id": 1794,
+              "id": 936,
               "attributes": {
-                "embed_name": "NBA 04",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTA0",
-                "idioma": "Inglés"
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTEx",
+                "idioma": "Español"
               }
             }
           ]
         },
         "country": {
           "data": {
-            "id": 4,
+            "id": 42,
             "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
               "image": {
                 "data": {
-                  "id": 569,
+                  "id": 571,
                   "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
                         "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
+                        "name": "thumbnail_NHL.png",
                         "path": null,
-                        "size": 10.36,
+                        "size": 19.71,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 10359
+                        "sizeInBytes": 19712
                       }
                     },
-                    "hash": "NBA_c1f26796ba",
+                    "hash": "NHL_a792e23ddd",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -977,6 +947,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -984,245 +955,14 @@
       }
     },
     {
-      "id": 46139,
+      "id": 46195,
       "attributes": {
-        "diary_description": "NBA: Chicago Bulls vs Miami Heat",
-        "diary_hour": "20:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:02.980Z",
-        "updatedAt": "2026-12-14T14:23:32.325Z",
-        "publishedAt": "2026-12-14T14:23:32.355Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1796,
-              "attributes": {
-                "embed_name": "NBA 06",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDY=",
-                "idioma": "Inglés"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46140,
-      "attributes": {
-        "diary_description": "NBA: Dallas Mavericks vs Milwaukee Bucks",
-        "diary_hour": "20:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:03.513Z",
-        "updatedAt": "2026-12-14T14:23:36.720Z",
-        "publishedAt": "2026-12-14T14:23:36.778Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1790,
-              "attributes": {
-                "embed_name": "NBA 07",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDc=",
-                "idioma": "Inglés"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46141,
-      "attributes": {
-        "diary_description": "NBA: Memphis Grizzlies vs Golden State Warriors",
-        "diary_hour": "20:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:04.730Z",
-        "updatedAt": "2026-12-14T14:23:41.273Z",
-        "publishedAt": "2026-12-14T14:23:41.303Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1795,
-              "attributes": {
-                "embed_name": "NBA 05",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTA1",
-                "idioma": "Inglés"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46146,
-      "attributes": {
-        "diary_description": "NFL: Jacksonville Jaguars vs Pittsburgh Steelers",
-        "diary_hour": "20:15:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:16.693Z",
-        "updatedAt": "2026-12-14T14:24:41.796Z",
-        "publishedAt": "2026-12-14T14:24:41.829Z",
+        "diary_description": "NHL: Columbus Blue Jackets vs Carolina Hurricanes",
+        "diary_hour": "19:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:40.319Z",
+        "updatedAt": "2026-12-15T12:38:01.570Z",
+        "publishedAt": "2026-12-15T12:38:01.602Z",
         "destacado": false,
         "embeds": {
           "data": [
@@ -1233,146 +973,50 @@
                 "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTEw",
                 "idioma": "Español"
               }
-            },
-            {
-              "id": 308,
-              "attributes": {
-                "embed_name": "ESPN MX",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG5teA==",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1808,
-              "attributes": {
-                "embed_name": "ESPN1 USA",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09ZXNwbl91c2E=",
-                "idioma": "Inglés"
-              }
-            },
-            {
-              "id": 640,
-              "attributes": {
-                "embed_name": "ESPN2",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG4y",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 532,
-              "attributes": {
-                "embed_name": "ESPN4 MX",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWVzcG40bXg=",
-                "idioma": "Español"
-              }
             }
           ]
         },
         "country": {
           "data": {
-            "id": 39,
+            "id": 42,
             "attributes": {
-              "name": "NFL",
-              "createdAt": "2023-12-11T23:55:39.209Z",
-              "updatedAt": "2025-09-14T15:49:37.487Z",
-              "publishedAt": "2023-12-11T23:55:40.732Z",
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
               "image": {
                 "data": {
-                  "id": 401,
+                  "id": 571,
                   "attributes": {
-                    "name": "nfl.png",
-                    "alternativeText": null,
-                    "caption": null,
-                    "width": 64,
-                    "height": 64,
-                    "formats": null,
-                    "hash": "nfl_c8afc9d155",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 1.84,
-                    "url": "/uploads/nfl_c8afc9d155.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2025-09-14T15:49:33.405Z",
-                    "updatedAt": "2025-09-14T15:49:33.405Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46142,
-      "attributes": {
-        "diary_description": "NBA: Houston Rockets vs New York Knicks",
-        "diary_hour": "20:30:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:06.729Z",
-        "updatedAt": "2026-12-14T14:23:46.547Z",
-        "publishedAt": "2026-12-14T14:23:46.575Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1798,
-              "attributes": {
-                "embed_name": "NBA 08",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDg=",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
                     "width": 256,
                     "height": 256,
                     "formats": {
                       "thumbnail": {
                         "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
                         "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
+                        "name": "thumbnail_NHL.png",
                         "path": null,
-                        "size": 10.36,
+                        "size": 19.71,
                         "width": 156,
                         "height": 156,
-                        "sizeInBytes": 10359
+                        "sizeInBytes": 19712
                       }
                     },
-                    "hash": "NBA_c1f26796ba",
+                    "hash": "NHL_a792e23ddd",
                     "ext": ".png",
                     "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
                     "previewUrl": null,
                     "provider": "local",
                     "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
                     "publishedAt": "2026-10-16T00:33:53.236Z",
                     "focalPoint": null
                   }
@@ -1381,6 +1025,7 @@
             }
           }
         },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -1388,253 +1033,14 @@
       }
     },
     {
-      "id": 46143,
+      "id": 46196,
       "attributes": {
-        "diary_description": "NBA: Phoenix Suns vs Atlanta Hawks",
-        "diary_hour": "21:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:07.379Z",
-        "updatedAt": "2026-12-14T14:23:51.441Z",
-        "publishedAt": "2026-12-14T14:23:51.471Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1800,
-              "attributes": {
-                "embed_name": "NBA 09",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMDk=",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46144,
-      "attributes": {
-        "diary_description": "NBA: Utah Jazz vs Minnesota Timberwolves",
-        "diary_hour": "21:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:08.009Z",
-        "updatedAt": "2026-12-14T14:23:57.012Z",
-        "publishedAt": "2026-12-14T14:23:57.044Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 838,
-              "attributes": {
-                "embed_name": "Disney+",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTg=",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1802,
-              "attributes": {
-                "embed_name": "NBA 10",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMTA=",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46145,
-      "attributes": {
-        "diary_description": "NBA: Los Angeles Lakers vs New Orleans Pelicans",
-        "diary_hour": "22:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:09.645Z",
-        "updatedAt": "2026-12-14T14:24:10.631Z",
-        "publishedAt": "2026-12-14T14:24:10.661Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 1804,
-              "attributes": {
-                "embed_name": "NBA 11",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09bmJhMTE=",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 4,
-            "attributes": {
-              "name": "NBA",
-              "createdAt": "2023-11-22T15:09:03.810Z",
-              "updatedAt": "2026-10-05T20:42:14.877Z",
-              "publishedAt": "2023-11-22T15:10:22.869Z",
-              "image": {
-                "data": {
-                  "id": 569,
-                  "attributes": {
-                    "name": "NBA.png",
-                    "alternativeText": "NBA",
-                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
-                        "hash": "thumbnail_NBA_c1f26796ba",
-                        "mime": "image/png",
-                        "name": "thumbnail_NBA.png",
-                        "path": null,
-                        "size": 10.36,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 10359
-                      }
-                    },
-                    "hash": "NBA_c1f26796ba",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 5.96,
-                    "url": "/uploads/NBA_c1f26796ba.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:14.867Z",
-                    "updatedAt": "2026-10-05T20:42:14.867Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
-      "id": 46148,
-      "attributes": {
-        "diary_description": "NHL: San Jose Sharks vs Vancouver Canucks",
-        "diary_hour": "22:00:00",
-        "date_diary": "2026-12-14",
-        "createdAt": "2026-12-14T12:44:22.083Z",
-        "updatedAt": "2026-12-14T14:25:04.180Z",
-        "publishedAt": "2026-12-14T14:25:04.211Z",
+        "diary_description": "NHL: Buffalo Sabres vs Calgary Flames",
+        "diary_hour": "19:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:40.886Z",
+        "updatedAt": "2026-12-15T12:38:07.567Z",
+        "publishedAt": "2026-12-15T12:38:07.599Z",
         "destacado": false,
         "embeds": {
           "data": [
@@ -1697,6 +1103,787 @@
             }
           }
         },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46197,
+      "attributes": {
+        "diary_description": "NHL: Boston Bruins vs Florida Panthers",
+        "diary_hour": "19:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:41.276Z",
+        "updatedAt": "2026-12-15T12:38:12.141Z",
+        "publishedAt": "2026-12-15T12:38:12.177Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 934,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTEy",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46179,
+      "attributes": {
+        "diary_description": "Copa Colombia: América de Cali vs Once Caldas",
+        "diary_hour": "19:30:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:30:31.226Z",
+        "updatedAt": "2026-12-15T12:37:16.265Z",
+        "publishedAt": "2026-12-15T12:37:16.307Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1936,
+              "attributes": {
+                "embed_name": "Win Play",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09d2lucGx1cw==",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 17,
+            "attributes": {
+              "name": "Colombia",
+              "createdAt": "2023-11-22T15:49:17.121Z",
+              "updatedAt": "2026-10-05T20:42:03.931Z",
+              "publishedAt": "2023-11-22T15:49:18.322Z",
+              "image": {
+                "data": {
+                  "id": 482,
+                  "attributes": {
+                    "name": "Colombia.png",
+                    "alternativeText": "Colombia",
+                    "caption": "sync:1816c30293680864d026651562c12130",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_Colombia_4e2c37acbb.png",
+                        "hash": "thumbnail_Colombia_4e2c37acbb",
+                        "mime": "image/png",
+                        "name": "thumbnail_Colombia.png",
+                        "path": null,
+                        "size": 5.13,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 5130
+                      }
+                    },
+                    "hash": "Colombia_4e2c37acbb",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 1.32,
+                    "url": "/uploads/Colombia_4e2c37acbb.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:03.920Z",
+                    "updatedAt": "2026-10-05T20:42:03.920Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46199,
+      "attributes": {
+        "diary_description": "NHL: Detroit Red Wings vs Los Angeles Kings",
+        "diary_hour": "19:30:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:41.707Z",
+        "updatedAt": "2026-12-15T12:38:22.058Z",
+        "publishedAt": "2026-12-15T12:38:22.091Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 935,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE0",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46159,
+      "attributes": {
+        "diary_description": "NBA: Cleveland Cavaliers vs San Antonio Spurs",
+        "diary_hour": "20:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:29:07.200Z",
+        "updatedAt": "2026-12-15T12:29:46.865Z",
+        "publishedAt": "2026-12-15T12:29:46.904Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1791,
+              "attributes": {
+                "embed_name": "NBA 01",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTAx",
+                "idioma": "Inglés"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "name": "NBA",
+              "createdAt": "2023-11-22T15:09:03.810Z",
+              "updatedAt": "2026-10-05T20:42:14.877Z",
+              "publishedAt": "2023-11-22T15:10:22.869Z",
+              "image": {
+                "data": {
+                  "id": 569,
+                  "attributes": {
+                    "name": "NBA.png",
+                    "alternativeText": "NBA",
+                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
+                        "hash": "thumbnail_NBA_c1f26796ba",
+                        "mime": "image/png",
+                        "name": "thumbnail_NBA.png",
+                        "path": null,
+                        "size": 10.36,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 10359
+                      }
+                    },
+                    "hash": "NBA_c1f26796ba",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 5.96,
+                    "url": "/uploads/NBA_c1f26796ba.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:14.867Z",
+                    "updatedAt": "2026-10-05T20:42:14.867Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46198,
+      "attributes": {
+        "diary_description": "NHL: Minnesota Wild vs Toronto Maple Leafs",
+        "diary_hour": "20:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:42.471Z",
+        "updatedAt": "2026-12-15T12:38:16.443Z",
+        "publishedAt": "2026-12-15T12:38:16.471Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1059,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE2",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46200,
+      "attributes": {
+        "diary_description": "NHL: Nashville Predators vs Seattle Kraken",
+        "diary_hour": "20:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:43.434Z",
+        "updatedAt": "2026-12-15T12:38:26.603Z",
+        "publishedAt": "2026-12-15T12:38:26.636Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 932,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE1",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46201,
+      "attributes": {
+        "diary_description": "NHL: St. Louis Blues vs Winnipeg Jets",
+        "diary_hour": "20:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:43.878Z",
+        "updatedAt": "2026-12-15T12:38:32.568Z",
+        "publishedAt": "2026-12-15T12:38:32.600Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1060,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE3",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46202,
+      "attributes": {
+        "diary_description": "NHL: Utah Mammoth vs New York Islanders",
+        "diary_hour": "21:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:44.565Z",
+        "updatedAt": "2026-12-15T12:38:36.695Z",
+        "publishedAt": "2026-12-15T12:38:36.727Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1058,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE4",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46203,
+      "attributes": {
+        "diary_description": "NHL: Dallas Stars vs Washington Capitals",
+        "diary_hour": "21:30:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:37:45.189Z",
+        "updatedAt": "2026-12-15T12:38:40.916Z",
+        "publishedAt": "2026-12-15T12:38:40.947Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1079,
+              "attributes": {
+                "embed_name": "Disney+",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWRpc25leTE5",
+                "idioma": "Español"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 42,
+            "attributes": {
+              "name": "NHL",
+              "createdAt": "2023-12-27T15:19:09.753Z",
+              "updatedAt": "2026-10-05T20:42:15.144Z",
+              "publishedAt": "2023-12-27T15:19:43.009Z",
+              "image": {
+                "data": {
+                  "id": 571,
+                  "attributes": {
+                    "name": "NHL.png",
+                    "alternativeText": "NHL",
+                    "caption": "sync:071933481c25f1ffa3b949e60d19a7bf",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NHL_a792e23ddd.png",
+                        "hash": "thumbnail_NHL_a792e23ddd",
+                        "mime": "image/png",
+                        "name": "thumbnail_NHL.png",
+                        "path": null,
+                        "size": 19.71,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 19712
+                      }
+                    },
+                    "hash": "NHL_a792e23ddd",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 10.27,
+                    "url": "/uploads/NHL_a792e23ddd.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:15.134Z",
+                    "updatedAt": "2026-10-05T20:42:15.134Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
+        "deportes": "futbol",
+        "channels": {
+          "data": []
+        }
+      }
+    },
+    {
+      "id": 46160,
+      "attributes": {
+        "diary_description": "NBA: Portland Trail Blazers vs Denver Nuggets",
+        "diary_hour": "23:00:00",
+        "date_diary": "2026-12-15",
+        "createdAt": "2026-12-15T12:29:42.323Z",
+        "updatedAt": "2026-12-15T12:29:51.001Z",
+        "publishedAt": "2026-12-15T12:29:51.035Z",
+        "destacado": false,
+        "embeds": {
+          "data": [
+            {
+              "id": 1792,
+              "attributes": {
+                "embed_name": "NBA 02",
+                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPW5iYTAy",
+                "idioma": "Inglés"
+              }
+            }
+          ]
+        },
+        "country": {
+          "data": {
+            "id": 4,
+            "attributes": {
+              "name": "NBA",
+              "createdAt": "2023-11-22T15:09:03.810Z",
+              "updatedAt": "2026-10-05T20:42:14.877Z",
+              "publishedAt": "2023-11-22T15:10:22.869Z",
+              "image": {
+                "data": {
+                  "id": 569,
+                  "attributes": {
+                    "name": "NBA.png",
+                    "alternativeText": "NBA",
+                    "caption": "sync:bab27ab7072ef64e534632a4ada85ecc",
+                    "width": 256,
+                    "height": 256,
+                    "formats": {
+                      "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_NBA_c1f26796ba.png",
+                        "hash": "thumbnail_NBA_c1f26796ba",
+                        "mime": "image/png",
+                        "name": "thumbnail_NBA.png",
+                        "path": null,
+                        "size": 10.36,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 10359
+                      }
+                    },
+                    "hash": "NBA_c1f26796ba",
+                    "ext": ".png",
+                    "mime": "image/png",
+                    "size": 5.96,
+                    "url": "/uploads/NBA_c1f26796ba.png",
+                    "previewUrl": null,
+                    "provider": "local",
+                    "provider_metadata": null,
+                    "createdAt": "2026-10-05T20:42:14.867Z",
+                    "updatedAt": "2026-10-05T20:42:14.867Z",
+                    "publishedAt": "2026-10-16T00:33:53.236Z",
+                    "focalPoint": null
+                  }
+                }
+              }
+            }
+          }
+        },
+        "estado_partido": null,
         "deportes": "futbol",
         "channels": {
           "data": []
@@ -1707,9 +1894,9 @@
   "meta": {
     "pagination": {
       "page": 1,
-      "pageSize": 20,
+      "pageSize": 23,
       "pageCount": 1,
-      "total": 20
+      "total": 23
     }
   }
 }
