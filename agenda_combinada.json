@@ -1,100 +1,6 @@
 {
   "data": [
     {
-      "id": 46372,
-      "attributes": {
-        "diary_description": "Taça de Portugal: Benfica vs Tondela",
-        "diary_hour": "15:45:00",
-        "date_diary": "2026-12-17",
-        "createdAt": "2026-12-17T12:42:54.821Z",
-        "updatedAt": "2026-12-17T12:49:02.122Z",
-        "publishedAt": "2026-12-17T12:49:02.168Z",
-        "destacado": false,
-        "embeds": {
-          "data": [
-            {
-              "id": 120,
-              "attributes": {
-                "embed_name": "Fox Sports",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPWZveHNwb3J0cw==",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 1936,
-              "attributes": {
-                "embed_name": "Win Play",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbGVzLnBocD9zdHJlYW09d2lucGx1cw==",
-                "idioma": "Español"
-              }
-            },
-            {
-              "id": 691,
-              "attributes": {
-                "embed_name": "Win Sports",
-                "embed_iframe": "/embed/eventos.html?r=aHR0cHM6Ly9sYTE4dHYuc3Uvdml2by9jYW5hbC5waHA/c3RyZWFtPXdpbnNwb3J0cw==",
-                "idioma": "Español"
-              }
-            }
-          ]
-        },
-        "country": {
-          "data": {
-            "id": 25,
-            "attributes": {
-              "name": "Portugal",
-              "createdAt": "2023-11-24T13:52:13.028Z",
-              "updatedAt": "2026-10-05T20:42:16.734Z",
-              "publishedAt": "2023-11-24T13:52:35.436Z",
-              "image": {
-                "data": {
-                  "id": 584,
-                  "attributes": {
-                    "name": "Portugal.png",
-                    "alternativeText": "Portugal",
-                    "caption": "sync:8c1ae0985aa7b4895ca5435d77c1a02b",
-                    "width": 256,
-                    "height": 256,
-                    "formats": {
-                      "thumbnail": {
-                        "ext": ".png",
-                        "url": "/uploads/thumbnail_Portugal_f1ff6a0e7f.png",
-                        "hash": "thumbnail_Portugal_f1ff6a0e7f",
-                        "mime": "image/png",
-                        "name": "thumbnail_Portugal.png",
-                        "path": null,
-                        "size": 7.78,
-                        "width": 156,
-                        "height": 156,
-                        "sizeInBytes": 7780
-                      }
-                    },
-                    "hash": "Portugal_f1ff6a0e7f",
-                    "ext": ".png",
-                    "mime": "image/png",
-                    "size": 2.06,
-                    "url": "/uploads/Portugal_f1ff6a0e7f.png",
-                    "previewUrl": null,
-                    "provider": "local",
-                    "provider_metadata": null,
-                    "createdAt": "2026-10-05T20:42:16.724Z",
-                    "updatedAt": "2026-10-05T20:42:16.724Z",
-                    "publishedAt": "2026-10-16T00:33:53.236Z",
-                    "focalPoint": null
-                  }
-                }
-              }
-            }
-          }
-        },
-        "estado_partido": null,
-        "deportes": "futbol",
-        "channels": {
-          "data": []
-        }
-      }
-    },
-    {
       "id": 46394,
       "attributes": {
         "diary_description": "NBA: Indiana Pacers vs Portland Trail Blazers",
@@ -1053,9 +959,9 @@
   "meta": {
     "pagination": {
       "page": 1,
-      "pageSize": 13,
+      "pageSize": 12,
       "pageCount": 1,
-      "total": 13
+      "total": 12
     }
   }
 }
