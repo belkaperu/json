@@ -71,9 +71,9 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Avisar si el APK no es de la app publicada
-        if: steps.apk.outputs.encontrado == 'true' && steps.apk.outputs.paquete != 'dza.fut.paipo'
+        if: steps.apk.outputs.encontrado == 'true' && steps.apk.outputs.paquete != 'naz.left.lefta'
         run: |
-          echo "::warning::El app.apk subido es del paquete '${{ steps.apk.outputs.paquete }}', no de dza.fut.paipo. Revisa que sea el APK correcto."
+          echo "::warning::El app.apk subido es del paquete '${{ steps.apk.outputs.paquete }}', no de naz.left.lefta. Revisa que sea el APK correcto."
 
       - name: Actualizar config_app.json
         if: steps.apk.outputs.encontrado == 'true'

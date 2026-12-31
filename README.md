@@ -166,10 +166,9 @@ Detalles que conviene saber:
 - Revertir: sube un APK con `versionCode` **mayor** al que quedó mal (no bajar el número).
 - `_nota` en `config_app.json`: campo de documentación, la app lo ignora (Gson).
 
-Repositorio de código de la app: `belkaperu/PelisLatino-Android-*-SOLO-CODIGO` (paquete
-`dza.fut.paipo`). El `app.apk` anterior a esta publicación era otro paquete (`dza.folbol.BLABONGO`,
-v7.0 de julio-2026) que **no** tiene verificación de versión; por eso no se le puede "matar" con
-el config, simplemente se queda como app aparte.
+El paquete publicado por `app.apk` es `naz.left.lefta`. Las APK anteriores con otros paquetes
+(como `dza.fut.paipo` o `dza.folbol.BLABONGO`) son instalaciones independientes; Android no las
+actualiza con esta APK.
 
 ## Nota sobre las cachés
 
